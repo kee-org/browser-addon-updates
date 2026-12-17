@@ -215,6 +215,14 @@
                     "applications": {
                         "gecko": { "strict_min_version": "126.0" }
                     }
+                },
+                {
+                    "version": "4.2.6",
+                    "update_link": "https://github.com/kee-org/browser-addon/releases/download/4.2.6/kee-4.2.6-beta-signed.xpi",
+                    "update_hash": "sha256:bfb9d77a5bf7802122472cf6da6b2277e8d6ce7907ca0a10ceb3bcf4dfe155f9",
+                    "applications": {
+                        "gecko": { "strict_min_version": "153.0" }
+                    }
                 }
             ]
         }
